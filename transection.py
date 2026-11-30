@@ -1,4 +1,5 @@
 name = input("Customer Name: ")
+pan = input("PAN Number: ")
 balance = float(input("Initial Balance: "))
 
 choice = input("Deposit(d)/Withdraw(w): ")
